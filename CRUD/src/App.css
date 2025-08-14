@@ -1,0 +1,111 @@
+body {
+  background-color: gray;
+  justify-items: center;
+}
+
+.import {
+  margin: 0;
+  padding: 0;
+  padding-right: 10px;
+  border-right: 1px solid lightgray;
+}
+
+.btn {
+  width: 100%;
+  text-align: right;
+  padding: 15px;
+}
+
+.btnLink {
+  text-decoration: none;
+  color: white;
+  padding: 5px;
+  background-color: rgb(0, 17, 245);
+}
+
+.post {
+  padding: 20px;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.link {
+  position: relative;
+  left: 400px;
+  text-decoration: none;
+  color: gray;
+}
+
+.list {
+  padding: 0;
+  list-style-type: none;
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formCreate {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  gap: 10px;
+  width: 400px;
+  border-radius: 10px;
+}
+
+.btnClose {
+  width: 30px;
+  align-self: end;
+  border: none;
+}
+
+.public {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.btnSubmit {
+  text-decoration: none;
+  color: white;
+  padding: 5px;
+  background-color: rgb(0, 17, 245);
+}  
+
+.textTextarea {
+  border: none;
+  background-color: #ebe9e9;
+  max-width: 400px;
+  height: 50px;
+}
+
+.textTextarea:focus {
+  outline: none ;
+} 
+
+.post-redact {
+  background-color: white;
+  width: 450px;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.removeReplace {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  gap: 10px;
+}
+
+.btnRemove {
+  background-color: rgb(196, 67, 67);
+  color: #ffff;
+  border: none;
+}
+
+.btnReplace {
+
+}
